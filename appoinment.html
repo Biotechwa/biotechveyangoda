@@ -4,13 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  
   <title>Book Appointment | Biotech Medical Laboratory</title>
   <meta name="description" content="Book a lab test or home sample collection visit at Biotech Medical Laboratory Veyangoda." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="lib/animate/animate.min.css" />
-  <meta name="theme-color" content="#2563EB" />
+  <meta name="theme-color" content="#0056B3" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -19,18 +16,23 @@
   <link rel="shortcut icon" href="lab/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="lab/apple-touch-icon.png" />
   <link rel="manifest" href="lab/site.webmanifest" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="lib/animate/animate.min.css" />
+  <link rel="stylesheet" href="css/style.css?v=5" />
 </head>
 <body>
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-group">
-        <span>Veyangoda · Bandaranayake Rd · Naiwala · Banduragoda</span>
-        <span>Open Mon–Sat from 6:30 AM</span>
+        <span><i class="fa-solid fa-location-dot"></i>117A, Negombo Road, Veyangoda</span>
+        <span><i class="fa-regular fa-clock"></i>Mon–Sat: 6:30 AM – 7:00 PM (Bandaranayake Rd till 8:30 PM)</span>
       </div>
       <div class="top-bar-group">
-        <a href="tel:+94332291726">Call: 033 229 1726</a>
-        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: 077 352 4143</a>
+        <a href="tel:+94332291726"><i class="fa-solid fa-phone"></i>033 229 1726</a>
+        <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i>077 352 4143</a>
       </div>
     </div>
   </div>
@@ -38,7 +40,7 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
-        <div class="brand-mark">BT</div>
+        <img src="lab/favicon-96x96.png" alt="Biotech Medical Laboratory Logo" class="brand-logo" />
         <div>
           <div class="brand-title">Bio<span>tech</span></div>
           <div class="brand-sub">Medical Laboratory</div>
@@ -48,49 +50,46 @@
       <nav class="nav-links" aria-label="Main Navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About Us</a>
-        <a href="service.html">Tests &amp; Prices</a>
+        <a href="service.html">Our Tests</a>
         <a href="appoinment.html" class="active">Appointment</a>
-        <a href="contact.html">Contact</a>
+        <a href="contact.html">Contact Us</a>
       </nav>
 
       <div class="nav-cta">
-        <a href="system.html" class="btn btn-outline btn-sm">Online Reports</a>
-        <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test</a>
+        <a href="system.html" class="btn btn-primary btn-sm"><i class="fa-regular fa-file-lines"></i>Online Reports</a>
       </div>
 
-      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Open menu">&#9776;</button>
+      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
     </div>
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
-      <a href="service.html">Tests &amp; Prices</a>
+      <a href="service.html">Our Tests</a>
       <a href="appoinment.html" class="active">Book Appointment / Home Visit</a>
-      <a href="contact.html">Contact &amp; Branches</a>
-      <a href="system.html" class="btn btn-outline btn-sm" style="margin-top:6px;">Download Online Report</a>
-      <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test Now</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="system.html" class="btn btn-primary btn-sm" style="margin-top:8px;">Online Reports</a>
     </div>
   </header>
 
   <section class="page-hero">
     <div class="container">
       <h1>Book a Lab Test or Home Visit</h1>
-      <p>Simple 1-minute booking. Choose your branch or request a nurse to visit your home.</p>
+      <p>Schedule a branch visit or request safe, convenient home sample collection in minutes.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container split-grid" style="align-items:start;">
       <div class="form-card">
-        <h2 style="margin:0 0 6px;color:var(--navy);font-size:22px;">Patient Booking Details</h2>
-        <p style="margin:0 0 22px;color:var(--muted);font-size:14.5px;">Fill in the fields below and our team will confirm your appointment quickly.</p>
+        <h2 style="margin:0 0 6px;color:var(--navy);font-size:21px;">Patient Appointment Form</h2>
+        <p style="margin:0 0 20px;color:var(--muted);font-size:14.5px;">Complete your details below and our team will confirm your booking.</p>
 
         <form id="appointmentForm" novalidate>
           <div class="hp-field" aria-hidden="true">
             <label for="apptWebsiteHp">Website</label>
             <input type="text" id="apptWebsiteHp" name="company_website" tabindex="-1" autocomplete="off" />
           </div>
-
           <div class="form-grid">
             <div class="form-group">
               <label for="apptName">Patient Full Name *</label>
@@ -150,28 +149,27 @@
               </select>
             </div>
             <div class="form-group full">
-              <label for="apptNotes">Home Address (for Home Visit) or Extra Notes</label>
-              <textarea id="apptNotes" class="form-control" placeholder="Include your address if booking a Home Visit, or list additional tests from your doctor's slip..."></textarea>
+              <label for="apptNotes">Home Address (for Home Visit) or Test Details</label>
+              <textarea id="apptNotes" class="form-control" placeholder="Include your address for Home Visit or list tests from your doctor's request slip..."></textarea>
             </div>
           </div>
-
           <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;">
-            <button type="submit" class="btn btn-primary" style="flex:1;min-width:200px;">Confirm Appointment</button>
-            <button id="apptWhatsAppBtn" type="button" class="btn btn-wa" style="flex:1;min-width:200px;">Send via WhatsApp</button>
+            <button type="submit" class="btn btn-primary" style="flex:1;min-width:190px;"><i class="fa-regular fa-calendar-check"></i>Confirm Appointment</button>
+            <button id="apptWhatsAppBtn" type="button" class="btn btn-wa" style="flex:1;min-width:190px;"><i class="fa-brands fa-whatsapp"></i>Send via WhatsApp</button>
           </div>
         </form>
       </div>
 
       <div style="display:grid;gap:20px;">
-        <div class="photo-card">
-          <img src="img/home-collection.jpg" alt="Friendly nurse providing home sample collection" />
+        <div class="corp-photo">
+          <img src="img/home-collection.jpg" alt="Home sample collection service" />
         </div>
         <div class="card">
-          <h3>Prefer to Book by Phone?</h3>
-          <p>Our friendly reception team is ready to help you schedule a lab visit or home collection right away.</p>
+          <h3>Need Direct Assistance?</h3>
+          <p>Call our Veyangoda lab desk or message us on WhatsApp to book by phone or ask for test prices.</p>
           <div style="display:grid;gap:10px;">
-            <a href="tel:+94332291726" class="btn btn-outline">Call 033 229 1726</a>
-            <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp 077 352 4143</a>
+            <a href="tel:+94332291726" class="btn btn-outline"><i class="fa-solid fa-phone"></i>Call 033 229 1726</a>
+            <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-wa"><i class="fa-brands fa-whatsapp"></i>WhatsApp 077 352 4143</a>
           </div>
         </div>
       </div>
@@ -183,41 +181,41 @@
       <div class="footer-grid">
         <div>
           <h4>Biotech Medical Laboratory</h4>
-          <p style="margin:0 0 12px;font-size:14.5px;">Trusted diagnostic laboratory serving Veyangoda and surrounding communities with accurate reports, experienced MLTs, and convenient home sample collection for over 23 years.</p>
-          <p style="margin:0;font-size:14px;">117A, Negombo Road, Veyangoda</p>
+          <p style="margin:0 0 12px;font-size:14px;">Premier diagnostic laboratory serving Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda with quality clinical testing and patient-centered care for over 23 years.</p>
+          <p style="margin:0;font-size:13.5px;">117A, Negombo Road, Veyangoda, Sri Lanka.</p>
         </div>
         <div>
-          <h4>For Patients</h4>
+          <h4>Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="system.html">Download Online Report</a></li>
-            <li><a href="appoinment.html">Book Lab / Home Visit</a></li>
-            <li><a href="service.html">Tests &amp; Price Sheets</a></li>
-            <li><a href="index.html#prepare">How to Prepare for Your Test</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="service.html">Our Tests</a></li>
+            <li><a href="appoinment.html">Book Appointment</a></li>
+            <li><a href="system.html">Online Reporting</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
         <div>
-          <h4>Price Lists</h4>
+          <h4>Price Inquiries</h4>
           <ul class="footer-links">
-            <li><a href="Biochemistry.html">Biochemistry Prices</a></li>
-            <li><a href="Hematology.html">Hematology Prices</a></li>
-            <li><a href="Urine.html">Urine Tests Prices</a></li>
-            <li><a href="ECG Price.html">ECG Price List</a></li>
+            <li><a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20please%20send%20Biochemistry%20test%20prices." target="_blank" rel="noopener noreferrer">Biochemistry Prices (WhatsApp)</a></li>
+            <li><a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20please%20send%20Hematology%20test%20prices." target="_blank" rel="noopener noreferrer">Hematology Prices (WhatsApp)</a></li>
+            <li><a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20please%20send%20Urine%20test%20prices." target="_blank" rel="noopener noreferrer">Urine Test Prices (WhatsApp)</a></li>
+            <li><a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20please%20send%20ECG%20test%20prices." target="_blank" rel="noopener noreferrer">ECG Price Inquiry (WhatsApp)</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contact Us</h4>
+          <h4>Get In Touch</h4>
           <ul class="footer-links">
-            <li><a href="tel:+94332291726">Landline: +94 33 229 1726</a></li>
+            <li><a href="tel:+94332291726">Phone: +94 33 229 1726</a></li>
             <li><a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a></li>
             <li><a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a></li>
             <li><a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer">Facebook Page</a></li>
           </ul>
         </div>
       </div>
-
       <div class="footer-bottom">
-        <span>&copy; 2026 Biotech Medical Laboratory, Veyangoda. All rights reserved.</span>
-        <a href="lab-portal.html" class="staff-dot" title="Staff Login">&#128274;</a>
+        <span>Copyright &copy; 2026 Biotech Medical Laboratory, Veyangoda. All rights reserved.</span>
+        <a href="lab-portal.html" class="staff-dot" title="Staff Portal"><i class="fa-solid fa-lock"></i></a>
       </div>
     </div>
   </footer>
@@ -229,7 +227,7 @@
         <button id="waCloseBtn" type="button" class="wa-popup-close" aria-label="Close">&times;</button>
       </div>
       <div class="wa-popup-body">
-        <p style="margin:0;">Need your report, test prices, or a home visit? Chat with our lab team directly.</p>
+        <p style="margin:0;">Need your report, test prices, or a home visit? Chat with our laboratory team directly.</p>
         <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20help%20with%20a%20lab%20test%20or%20report." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Start WhatsApp Chat</a>
         <a href="tel:+94332291726" class="btn btn-outline btn-sm">Call 033 229 1726</a>
       </div>
@@ -240,6 +238,6 @@
   </div>
 
   <script src="lib/wow/wow.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
