@@ -489,3 +489,181 @@
     syncAuthView();
   }
 })();
+
+/* === Biotech v5: Test Prices Manager (Lab Portal) & Dynamic Service Catalog === */
+(function () {
+  const PRICES_KEY = 'biotech_v5_test_prices';
+  const WA_NUM = '94773524143';
+  const DEFAULT_TESTS = [
+    { id: 'TST-101', name: 'Full Blood Count (FBC)', category: 'Hematology', prep: 'No fasting needed', desc: 'Evaluates red blood cells, white blood cells, hemoglobin, and platelets for general health and infection screening.', price: '' },
+    { id: 'TST-102', name: 'Fasting Blood Sugar (FBS)', category: 'Biochemistry', prep: '8–10 hrs fasting', desc: 'Measures blood glucose levels after fasting to screen and monitor diabetes.', price: '' },
+    { id: 'TST-103', name: 'Lipid Profile', category: 'Biochemistry', prep: '10–12 hrs fasting', desc: 'Complete cholesterol panel (Total, HDL, LDL, Triglycerides) to assess cardiovascular health.', price: '' },
+    { id: 'TST-104', name: 'HbA1c (3-Month Sugar)', category: 'Biochemistry', prep: 'No fasting needed', desc: 'Reflects average blood sugar control over the past 2 to 3 months without requiring fasting.', price: '' },
+    { id: 'TST-105', name: 'Liver Function Test (LFT)', category: 'Biochemistry', prep: 'Same-day report', desc: 'Checks liver enzymes (SGOT/AST, SGPT/ALT), bilirubin, and proteins to evaluate liver health.', price: '' },
+    { id: 'TST-106', name: 'Serum Creatinine & Renal', category: 'Biochemistry', prep: 'Same-day report', desc: 'Measures kidney filtration function and key electrolytes for early renal care.', price: '' },
+    { id: 'TST-107', name: 'Urine Full Report (UFR)', category: 'Urine', prep: 'Morning sample ideal', desc: 'Microscopic and chemical urine analysis to check urinary tract health, sugar, and protein.', price: '' },
+    { id: 'TST-108', name: 'Resting 12-Lead ECG', category: 'Cardiology', prep: 'Immediate trace', desc: 'Quick, painless recording of heart electrical activity performed at our main Veyangoda facility.', price: '' },
+    { id: 'TST-109', name: 'Family Wellness Checkup', category: 'Packages', prep: 'Home visit available', desc: 'Combines FBC, FBS, Lipid Profile, Liver & Kidney screening, and UFR for complete annual health monitoring.', price: '' }
+  ];
+
+  function escHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function loadTests() {
+    try {
+      const raw = localStorage.getItem(PRICES_KEY);
+      if (!raw) return DEFAULT_TESTS.slice();
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) && parsed.length ? parsed : DEFAULT_TESTS.slice();
+    } catch (e) {
+      return DEFAULT_TESTS.slice();
+    }
+  }
+
+  function saveTests(list) {
+    try { localStorage.setItem(PRICES_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+
+  // Dynamic Service Page Renderer (service.html)
+  const dynGrid = document.getElementById('dynamicTestGrid');
+  if (dynGrid) {
+    let activeCat = 'all';
+    const searchEl = document.getElementById('testSearchInput');
+    const emptyEl = document.getElementById('emptyTestState');
+
+    function renderPublicTests() {
+      const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+      const tests = loadTests().filter((t) => {
+        const catOk = activeCat === 'all' || t.category === activeCat;
+        const txt = (t.name + ' ' + t.category + ' ' + (t.desc || '')).toLowerCase();
+        return catOk && (!q || txt.indexOf(q) !== -1);
+      });
+
+      if (!tests.length) {
+        dynGrid.innerHTML = '';
+        if (emptyEl) emptyEl.classList.remove('hidden');
+        return;
+      }
+      if (emptyEl) emptyEl.classList.add('hidden');
+
+      dynGrid.innerHTML = tests.map((t) => {
+        const priceVal = String(t.price || '').trim();
+        const waMsg = encodeURIComponent('Hello Biotech Medical Laboratory, please let me know the current price for: ' + t.name);
+        const waUrl = 'https://wa.me/' + WA_NUM + '?text=' + waMsg;
+        const priceBadge = priceVal
+          ? '<div style="font-weight:700;color:#0056B3;font-size:15px;">LKR ' + escHtml(priceVal) + '</div>'
+          : '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="font-weight:600;color:#15803D;font-size:13.5px;"><i class="fa-brands fa-whatsapp"></i> Request Price</a>';
+        return (
+          '<div class="test-card">' +
+            '<span class="test-tag">' + escHtml(t.category) + '</span>' +
+            '<h3>' + escHtml(t.name) + '</h3>' +
+            '<p>' + escHtml(t.desc || 'Verified clinical diagnostic testing with fast online & WhatsApp reporting.') + '</p>' +
+            '<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;">' +
+              '<span style="font-size:13px;color:#5A6A7E;">' + escHtml(t.prep || 'Same-day report') + '</span>' +
+              priceBadge +
+            '</div>' +
+            '<div class="test-meta">' +
+              '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="color:#15803D;font-weight:600;"><i class="fa-brands fa-whatsapp"></i> WhatsApp Price</a>' +
+              '<a href="appoinment.html?service=' + encodeURIComponent(t.name) + '" class="card-link" style="margin:0;">Book Test <i class="fa-solid fa-arrow-right"></i></a>' +
+            '</div>' +
+          '</div>'
+        );
+      }).join('');
+    }
+
+    document.querySelectorAll('.filter-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-pill').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCat = btn.getAttribute('data-category') || 'all';
+        renderPublicTests();
+      });
+    });
+    if (searchEl) searchEl.addEventListener('input', renderPublicTests);
+    renderPublicTests();
+  }
+
+  // Staff Portal Test Prices Manager (lab-portal.html)
+  const priceListEl = document.getElementById('adminPriceList');
+  const addPriceForm = document.getElementById('addTestPriceForm');
+  const tabPriceBtn = document.querySelector('.portal-tab[data-tab="prices"]');
+  const panelPrices = document.getElementById('panelPrices');
+
+  if (tabPriceBtn && panelPrices) {
+    document.querySelectorAll('.portal-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isPrices = btn.getAttribute('data-tab') === 'prices';
+        panelPrices.classList.toggle('hidden', !isPrices);
+        if (isPrices) {
+          document.getElementById('panelAppts')?.classList.add('hidden');
+          document.getElementById('panelMsgs')?.classList.add('hidden');
+          document.getElementById('panelSettings')?.classList.add('hidden');
+          renderAdminPrices();
+        }
+      });
+    });
+  }
+
+  function renderAdminPrices() {
+    if (!priceListEl) return;
+    const tests = loadTests();
+    const countEl = document.getElementById('tabPriceCount');
+    if (countEl) countEl.textContent = String(tests.length);
+
+    priceListEl.innerHTML = tests.map((t) => (
+      '<tr>' +
+        '<td><strong>' + escHtml(t.name) + '</strong><br/><small style="color:#5A6A7E;">' + escHtml(t.prep || '') + '</small></td>' +
+        '<td>' + escHtml(t.category) + '</td>' +
+        '<td><input type="text" class="form-control price-edit-input" data-id="' + escHtml(t.id) + '" value="' + escHtml(t.price || '') + '" placeholder="Leave blank for WhatsApp" style="min-height:38px;padding:6px 10px;max-width:170px;" /></td>' +
+        '<td style="white-space:nowrap;">' +
+          '<button type="button" class="btn btn-primary btn-sm save-price-btn" data-id="' + escHtml(t.id) + '">Save</button> ' +
+          '<button type="button" class="btn btn-outline btn-sm del-price-btn" data-id="' + escHtml(t.id) + '" style="color:#B91C1C;">Delete</button>' +
+        '</td>' +
+      '</tr>'
+    )).join('');
+
+    priceListEl.querySelectorAll('.save-price-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-id');
+        const input = priceListEl.querySelector('.price-edit-input[data-id="' + id + '"]');
+        const list = loadTests();
+        const item = list.find((x) => x.id === id);
+        if (item && input) {
+          item.price = input.value.trim();
+          saveTests(list);
+          btn.textContent = 'Saved ✓';
+          setTimeout(() => { btn.textContent = 'Save'; }, 1400);
+        }
+      });
+    });
+
+    priceListEl.querySelectorAll('.del-price-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const id = btn.getAttribute('data-id');
+        saveTests(loadTests().filter((x) => x.id !== id));
+        renderAdminPrices();
+      });
+    });
+  }
+
+  if (addPriceForm) {
+    addPriceForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('newTestName').value.trim();
+      const category = document.getElementById('newTestCat').value;
+      const prep = document.getElementById('newTestPrep').value.trim() || 'Same-day report';
+      const price = document.getElementById('newTestPrice').value.trim();
+      const desc = document.getElementById('newTestDesc').value.trim() || 'Clinical diagnostic test performed on automated analyzers.';
+      if (!name) return;
+      const list = loadTests();
+      list.unshift({ id: 'TST-' + Date.now().toString().slice(-6), name, category, prep, desc, price });
+      saveTests(list);
+      addPriceForm.reset();
+      renderAdminPrices();
+    });
+    renderAdminPrices();
+  }
+})();
