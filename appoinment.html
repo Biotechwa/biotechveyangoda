@@ -1,343 +1,255 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>Biotech Laboratory</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Biotech Laboratory" name="keywords">
-    <meta content="Welcome to Biotech Laboratory. We specialize in innovative biotech solutions." name="description">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/lab/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/lab/favicon.svg" />
-    <link rel="shortcut icon" href="/lab/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/lab/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="Biotech" />
-    <link rel="manifest" href="/lab/site.webmanifest" />
-
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Red+Rose:wght@600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Icon Font Stylesheet -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.4/font/bootstrap-icons.css">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | Biotech Medical Laboratory</title>
+  <meta name="description" content="Book an online laboratory appointment or home sample collection at Biotech Medical Laboratory Veyangoda." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="lib/animate/animate.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-    <!-- Spinner Start -->
-    <div id="spinner"
-        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-group">
+        <span>Veyangoda · Bandaranayake Rd · Naiwala · Banduragoda</span>
+        <span>Mon–Sat: 6:30 AM – 8:30 PM (Bandaranayake Rd)</span>
+      </div>
+      <div class="top-bar-group">
+        <a href="tel:+94332291726">+94 33 229 1726</a>
+        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp Reports</a>
+      </div>
     </div>
-    <!-- Spinner End -->
+  </div>
 
+  <header class="site-header glass-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">BT</div>
+        <div>
+          <div class="brand-title">Bio<span>tech</span></div>
+          <div class="brand-sub">Medical Laboratory</div>
+        </div>
+      </a>
 
-    <!-- Topbar Start -->
-    <div class="container-fluid py-2 d-none d-lg-flex">
-        <div class="container">
-            <div class="d-flex justify-content-between">
-                <div>
-                    <small class="me-3"><i class="fa fa-map-marker-alt me-2"></i>Veyangoda/Naiwala/Banduragoda Road</small>
-                    <small class="me-3"><i class="fa fa-clock me-2"></i>Mon-Sat 6.30am-7pm, Sun</small>
-                </div>
-                <nav class="breadcrumb mb-0">
-                    <a class="breadcrumb-item small text-body" href="http://wa.me/94776615379">Career</a>
-                    <a class="breadcrumb-item small text-body" href="http://wa.me/94776615379">Support</a>
-                    <a class="breadcrumb-item small text-body" href="http://wa.me/94776615379">Terms</a>
-                    <a class="breadcrumb-item small text-body" href="http://wa.me/94776615379">FAQs</a>
-                </nav>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Services &amp; Tests</a>
+        <a href="appoinment.html" class="active">Appointment</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="system.html" class="btn btn-outline btn-sm">Online Reports</a>
+        <a href="appoinment.html" class="btn btn-primary btn-sm">Book Test</a>
+      </div>
+
+      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Menu">&#9776;</button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="service.html">Services &amp; Tests</a>
+      <a href="appoinment.html" class="active">Book Appointment</a>
+      <a href="contact.html">Contact &amp; Branches</a>
+      <div class="mobile-drawer-actions">
+        <a href="system.html" class="btn btn-outline btn-sm" style="flex:1;">Online Reports</a>
+        <a href="appoinment.html" class="btn btn-primary btn-sm" style="flex:1;">Book Test</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Home / Book Appointment</div>
+      <h1>Book a Lab Test or Home Sample Collection</h1>
+      <p>Skip the morning queue or request a trained phlebotomist to visit your home across Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="gap:2rem;align-items:start;">
+        <div class="glass-card form-card wow fadeInUp">
+          <span class="eyebrow">Online Booking Form</span>
+          <h2 style="font-size:1.4rem;font-weight:800;margin-bottom:1.25rem;">Patient &amp; Test Details</h2>
+
+          <form id="appointmentForm" class="form-grid">
+            <div class="form-row-2">
+              <div>
+                <label for="apptName" class="form-label">Full Name *</label>
+                <input id="apptName" type="text" required class="form-control" placeholder="e.g. Nimal Perera" />
+              </div>
+              <div>
+                <label for="apptPhone" class="form-label">Mobile / WhatsApp Number *</label>
+                <input id="apptPhone" type="tel" required class="form-control" placeholder="e.g. 077 123 4567" />
+              </div>
             </div>
-        </div>
-    </div>
-    <!-- Topbar End -->
 
-
-    <!-- Brand Start -->
-    <div class="container-fluid bg-primary text-white pt-4 pb-5 d-none d-lg-flex">
-        <div class="container pb-2">
-            <div class="d-flex align-items-center justify-content-between">
-                <div class="d-flex">
-                    <i class="bi bi-telephone-inbound fs-2"></i>
-                    <div class="ms-3">
-                        <h5 class="text-white mb-0">Call Now</h5>
-                        <span>+94773524143</span>
-                    </div>
-                </div>
-                <a href="index" class="h1 text-white mb-0">Bio<span class="text-dark">tech</span></a>
-                <div class="d-flex">
-                    <i class="bi bi-envelope fs-2"></i>
-                    <div class="ms-3">
-                        <h5 class="text-white mb-0">Mail Now</h5>
-                        <span>biotechveyangoda.com@gmail.com</span>
-                    </div>
-                </div>
+            <div class="form-row-2">
+              <div>
+                <label for="apptEmail" class="form-label">Email Address</label>
+                <input id="apptEmail" type="email" class="form-control" placeholder="Optional" />
+              </div>
+              <div>
+                <label for="apptVisitType" class="form-label">Visit Type *</label>
+                <select id="apptVisitType" required class="form-control">
+                  <option value="Walk-in Lab Visit">Walk-in Lab Visit</option>
+                  <option value="Home Sample Collection">Home Sample Collection</option>
+                </select>
+              </div>
             </div>
-        </div>
-    </div>
-    <!-- Brand End -->
 
-
-    <!-- Navbar Start -->
-    <div class="container-fluid sticky-top">
-        <div class="container">
-            <nav class="navbar navbar-expand-lg navbar-light bg-white py-lg-0 px-lg-3">
-                <a href="index" class="navbar-brand d-lg-none">
-                    <h1 class="text-primary m-0">Bio<span class="text-dark">tech</span></h1>
-                </a>
-                <button type="button" class="navbar-toggler me-0" data-bs-toggle="collapse"
-                    data-bs-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarCollapse">
-                    <div class="navbar-nav">
-                        <a href="index" class="nav-item nav-link active">Home</a>
-                        <a href="about" class="nav-item nav-link">About</a>
-                        <a href="service" class="nav-item nav-link">Services</a>
-                        <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
-                            <div class="dropdown-menu bg-light m-0">
-                                <a href="feature" class="dropdown-item">Features</a>
-                                <a href="testimonial" class="dropdown-item">Testimonial</a>
-                                <a href="appoinment" class="dropdown-item">Appoinment</a>
-                                <a href="system" class="dropdown-item">system</a>
-                            </div>
-                        </div>
-                        <a href="contact" class="nav-item nav-link">Contact</a>
-                    </div>
-                    <div class="ms-auto d-none d-lg-flex">
-                        <a class="btn btn-sm-square btn-primary ms-2" href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-sm-square btn-primary ms-2" href="http://wa.me/94773524143"><i class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </div>
-    <!-- Navbar End -->
-
-
-    <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5 mt-4">
-            <h1 class="display-2 text-white mb-3 animated slideInDown">Appoinment</h1>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item" aria-current="page">Appoinment</li>
-                </ol>
-            </nav>
-        </div>
-    </div>
-    <!-- Page Header End -->
-
-    
-    <!-- Appoinment Start -->
-    <div class="container-fluid py-5">
-        <div class="container">
-            <div class="row g-5">
-                <!-- Left Side: Content Section -->
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <h1 class="display-6 mb-4">We Ensure You Will Always Get The Best Result</h1>
-                    <p>At Biotech Laboratory, we prioritize precision, quality, and customer care, ensuring that every test is handled with the utmost accuracy and confidentiality.</p>
-                    <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.3s">
-                        <div class="icon-box-primary">
-                            <i class="bi bi-geo-alt text-dark fs-1"></i>
-                        </div>
-                        <div class="ms-3">
-                            <h5>Lab Address</h5>
-                            <span>117A, Negombo Road, Veyangoda</span>
-                        </div>
-                    </div>
-                    <hr>
-                    <div class="d-flex align-items-start wow fadeIn" data-wow-delay="0.4s">
-                        <div class="icon-box-primary">
-                            <i class="bi bi-clock text-dark fs-1"></i>
-                        </div>
-                        <div class="ms-3">
-                            <h5>Open Time</h5>
-                            <span>Mon-Sat 6.30am-7pm, Sun Closed</span>
-                        </div>
-                    </div>
-                </div>
-    
-                <!-- Right Side: Form Section -->
-                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <h2 class="mb-4">Online Appointment</h2>
-                    <form id="appointment-form" onsubmit="sendToWhatsApp(event)">
-                        <div class="row g-3">
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
-                                    <label for="name">Your Name</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control" id="mail" placeholder="Your Email" required>
-                                    <label for="mail">Your Email</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="mobile" placeholder="Your Mobile" required>
-                                    <label for="mobile">Your Mobile</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6">
-                                <div class="form-floating">
-                                    <select class="form-select" id="service" required>
-                                        <option selected>ECG</option>
-                                        <option value="BLOOD Tests">BLOOD Tests</option>
-                                        <option value="URINE Tests">URINE Tests</option>
-                                        <option value="FBC Tests">FBC Tests</option>
-                                    </select>
-                                    <label for="service">Choose A Service</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <div class="form-floating">
-                                    <textarea class="form-control" placeholder="Leave a message here" id="message"
-                                        style="height: 130px" required></textarea>
-                                    <label for="message">Message</label>
-                                </div>
-                            </div>
-                            <div class="col-12 text-center">
-                                <button class="btn btn-primary w-100 py-3" type="submit">Submit Now</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
+            <div class="form-row-2">
+              <div>
+                <label for="apptBranch" class="form-label">Preferred Branch / Area *</label>
+                <select id="apptBranch" required class="form-control">
+                  <option value="Veyangoda (Main Lab)">Veyangoda (Main Lab — Negombo Rd)</option>
+                  <option value="Bandaranayake Road">Bandaranayake Road</option>
+                  <option value="Naiwala">Naiwala</option>
+                  <option value="Banduragoda">Banduragoda</option>
+                </select>
+              </div>
+              <div>
+                <label for="apptService" class="form-label">Test / Service *</label>
+                <select id="apptService" required class="form-control">
+                  <option value="Full Blood Count (FBC)">Full Blood Count (FBC)</option>
+                  <option value="Biochemistry / Lipid & Fasting Blood Sugar">Biochemistry / Lipid &amp; Fasting Blood Sugar</option>
+                  <option value="HbA1c (Diabetes Monitoring)">HbA1c (Diabetes Monitoring)</option>
+                  <option value="Liver / Renal Profile (LFT / RFT)">Liver / Renal Profile (LFT / RFT)</option>
+                  <option value="High-Sensitivity 12-Lead ECG">High-Sensitivity 12-Lead ECG</option>
+                  <option value="Urine Full Report (UFR)">Urine Full Report (UFR)</option>
+                  <option value="Urine Culture & ABST">Urine Culture &amp; ABST</option>
+                  <option value="Preventive Family Wellness Panel">Preventive Family Wellness Panel</option>
+                  <option value="Other / Multiple Tests">Other / Multiple Tests</option>
+                </select>
+              </div>
             </div>
-        </div>
-    </div>
-    
-    <script>
-    function sendToWhatsApp(event) {
-        event.preventDefault(); // Prevent form from submitting traditionally
-    
-        // Get form data
-        var name = document.getElementById("name").value;
-        var email = document.getElementById("mail").value;
-        var mobile = document.getElementById("mobile").value;
-        var service = document.getElementById("service").value;
-        var message = document.getElementById("message").value;
-    
-        // Build the WhatsApp message
-        var whatsappMessage = `*Appointment Request*\n\nName: ${name}\nEmail: ${email}\nMobile: ${mobile}\nService: ${service}\nMessage: ${message}`;
-    
-        // Encode the message to be URL safe
-        var encodedMessage = encodeURIComponent(whatsappMessage);
-    
-        // Create the WhatsApp URL
-        var whatsappURL = `https://wa.me/94773524143?text=${encodedMessage}`;
-    
-        // Automatically open the WhatsApp chat
-        window.location.href = whatsappURL;
-    }
-    </script>
-    
-    <!-- Appoinment Stop -->
 
-
-    <!-- Footer Start -->
-    <div class="container-fluid footer position-relative bg-dark text-white-50 py-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container">
-            <div class="row g-5 py-5">
-                <div class="col-lg-6 pe-lg-5">
-                    <a href="index.html" class="navbar-brand">
-                        <h1 class="h1 text-primary mb-0">Bio<span class="text-white">tech</span></h1>
-                    </a>
-                    <p class="fs-5 mb-4"> At Biotech Laboratory, we prioritize precision, quality, and customer care, ensuring that every test is handled with the utmost accuracy and confidentiality..
-
-</p>
-                    <p><i class="fa fa-map-marker-alt me-2"></i>117/A,Negombo Road , Veyangoda</p>
-                    <p><i class="fa fa-phone-alt me-2"></i>+94773524143</p>
-                    <p><i class="fa fa-envelope me-2"></i>biotechveyangoda.com@gmail.com
-                    <div class="d-flex mt-4">
-                        <a class="btn btn-lg-square btn-primary me-2" href="http://wa.me/94773524143"><i class="fab fa-whatsapp"></i></a>
-                        <a class="btn btn-lg-square btn-primary me-2" href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/"><i class="fab fa-facebook-f"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-6 ps-lg-5">
-                    <div class="row g-5">
-                        <div class="col-sm-6">
-                            <h4 class="text-light mb-4">Quick Links</h4>
-                            <a class="btn btn-link" href="about">About Us</a>
-                            <a class="btn btn-link" href="contact">Contact Us</a>
-                            <a class="btn btn-link" href="service">Our Services</a>
-                            <a class="btn btn-link" href="">Terms & Condition</a>
-                            <a class="btn btn-link" href="http://wa.me/94773524143">Support</a>
-                        </div>
-                        <div class="col-sm-6">
-                            <h4 class="text-light mb-4">Popular Links</h4>
-                            <a class="btn btn-link" href="about">About Us</a>
-                            <a class="btn btn-link" href="contact">Contact Us</a>
-                            <a class="btn btn-link" href="service">Our Services</a>
-                            <a class="btn btn-link" href="">Terms & Condition</a>
-                            <a class="btn btn-link" href="http://wa.me/94773524143">Support</a>
-                        </div>
-                        <div class="col-sm-12">
-                            <h4 class="text-light mb-4">Contact us</h4>
-                            <div class="w-100">
-                                <div class="input-group">
-                                    <input type="text" class="form-control border-0 py-3 px-4" style="background: rgba(255, 255, 255, .1);" placeholder="Your Email Address"><button class="btn btn-primary px-4">Sign Up</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="form-row-2">
+              <div>
+                <label for="apptDate" class="form-label">Preferred Date *</label>
+                <input id="apptDate" type="date" required class="form-control" />
+              </div>
+              <div>
+                <label for="apptTime" class="form-label">Preferred Time Slot</label>
+                <select id="apptTime" class="form-control">
+                  <option value="Morning (6:30 AM – 9:30 AM) — Fasting">Morning (6:30 AM – 9:30 AM) — Fasting</option>
+                  <option value="Mid-Morning (9:30 AM – 12:30 PM)">Mid-Morning (9:30 AM – 12:30 PM)</option>
+                  <option value="Afternoon (12:30 PM – 4:30 PM)">Afternoon (12:30 PM – 4:30 PM)</option>
+                  <option value="Evening (4:30 PM – 8:30 PM)">Evening (4:30 PM – 8:30 PM)</option>
+                </select>
+              </div>
             </div>
-        </div>
-    </div>
-    <!-- Footer End -->
 
-
-    <!-- Copyright Start -->
-    <div class="container-fluid copyright bg-dark text-white-50 py-4">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; <a href="#">Biotech Laboratory </a>. All Rights Reserved.</p>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-                    <p class="mb-0">Designed by <a href="https://api.whatsapp.com/send/?phone=94767810623&text&type=phone_number&app_absent=0">Theekshana</a></p>
-                </div>
+            <div>
+              <label for="apptNotes" class="form-label">Home Address (for Home Visit) or Special Notes</label>
+              <textarea id="apptNotes" rows="3" class="form-control" placeholder="Include address or doctor's requested tests..."></textarea>
             </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:0.35rem;">
+              <button type="submit" class="btn btn-primary">Confirm Appointment</button>
+              <button type="button" id="apptWhatsAppBtn" class="btn btn-whatsapp">Also Send via WhatsApp</button>
+            </div>
+          </form>
         </div>
+
+        <div style="display:grid;gap:1.25rem;">
+          <div class="glass-card media-card wow fadeInUp" data-wow-delay="0.1s">
+            <img src="img/home-collection.jpg" alt="Home sample collection" />
+            <div class="media-card-body">
+              <h3 style="font-size:1.05rem;font-weight:800;">Fasting Test Reminder</h3>
+              <p style="font-size:0.84rem;color:var(--brand-slate);margin-top:0.35rem;">
+                For Fasting Blood Sugar (FBS) and Lipid Profile, fast for 10–12 hours overnight. Plain drinking water is permitted. Morning slots from 6:30 AM are recommended.
+              </p>
+            </div>
+          </div>
+
+          <div class="glass-card wow fadeInUp" data-wow-delay="0.15s" style="padding:1.5rem;">
+            <h3 style="font-size:1rem;font-weight:800;margin-bottom:0.65rem;">Need Urgent Assistance?</h3>
+            <p style="font-size:0.84rem;color:var(--brand-slate);">Call our main laboratory reception or message us directly on WhatsApp:</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1rem;">
+              <a href="tel:+94332291726" class="btn btn-outline btn-sm">Call +94 33 229 1726</a>
+              <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp +94 77 352 4143</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <!-- Copyright End -->
+  </section>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:0.65rem;">Bio<span style="color:#7DD3FC;">tech</span> Medical Laboratory</div>
+        <p style="font-size:0.84rem;color:rgba(255,255,255,0.72);max-width:420px;">
+          Delivering accurate, fast, and confidential diagnostic laboratory services across Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda for over 23 years.
+        </p>
+        <div style="display:flex;gap:0.65rem;margin-top:1rem;">
+          <a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">Facebook</a>
+          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp</a>
+        </div>
+      </div>
 
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <div class="footer-links">
+          <a href="about.html">About &amp; Quality</a>
+          <a href="service.html">Tests &amp; Preparation</a>
+          <a href="system.html">Online Reports Portal</a>
+          <a href="appoinment.html">Book Appointment</a>
+          <a href="contact.html">Branches &amp; Contact</a>
+        </div>
+      </div>
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+      <div>
+        <div class="footer-heading">Main Laboratory</div>
+        <div class="footer-links">
+          <span>117A, Negombo Road, Veyangoda</span>
+          <a href="tel:+94332291726">Tel: +94 33 229 1726</a>
+          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a>
+          <a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a>
+        </div>
+      </div>
+    </div>
 
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>
+          &copy; 2026 Biotech Medical Laboratory. All Rights Reserved.
+          <a href="lab-portal.html" class="staff-dot" title="Staff Portal" aria-label="Staff Portal">&#128274;</a>
+        </div>
+        <div>Veyangoda · Sri Lanka</div>
+      </div>
+    </div>
+  </footer>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+  <!-- Floating Glassy WhatsApp Widget -->
+  <div class="wa-widget">
+    <div id="waPopup" class="wa-popup">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+        <strong style="font-size:0.84rem;color:var(--brand-navy);">Biotech Laboratory</strong>
+        <button id="waCloseBtn" type="button" style="border:none;background:none;font-size:1.1rem;cursor:pointer;color:var(--brand-slate);">&times;</button>
+      </div>
+      <p style="font-size:0.78rem;color:var(--brand-slate);margin-bottom:0.75rem;">
+        Need test fees, fasting prep advice, report updates, or a home sample collection? Chat with our lab team on WhatsApp.
+      </p>
+      <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20to%20make%20an%20inquiry."
+         target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width:100%;">
+        Start WhatsApp Chat
+      </a>
+    </div>
+    <button id="waToggleBtn" type="button" class="wa-toggle" aria-label="WhatsApp Lab Support">
+      <span class="wa-circle">WA</span>
+      <span>WhatsApp Lab</span>
+    </button>
+  </div>
 
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+  <script src="lib/wow/wow.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>

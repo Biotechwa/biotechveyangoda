@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Staff Portal | Biotech Medical Laboratory</title>
+  <meta name="description" content="Authorized Biotech Medical Laboratory staff portal for managing website appointments and inquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="lib/animate/animate.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="portalApp" style="min-height:100vh;">
+    <!-- Login Screen -->
+    <div id="portalLoginScreen" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;">
+      <div class="glass-card" style="max-width:420px;width:100%;padding:2.25rem;">
+        <div style="text-align:center;margin-bottom:1.5rem;">
+          <div class="brand-mark" style="margin:0 auto 0.85rem;">BT</div>
+          <h1 style="font-size:1.35rem;font-weight:800;">Biotech Lab Staff Portal</h1>
+          <p style="font-size:0.8rem;color:var(--brand-slate);margin-top:0.25rem;">Authorized laboratory personnel only</p>
+        </div>
+        <form id="staffLoginForm" class="form-grid">
+          <div>
+            <label for="staffUser" class="form-label">Staff Username</label>
+            <input id="staffUser" type="text" required autocomplete="username" class="form-control" placeholder="Enter staff username" />
+          </div>
+          <div>
+            <label for="staffPass" class="form-label">Passcode</label>
+            <input id="staffPass" type="password" required autocomplete="current-password" class="form-control" placeholder="Enter passcode" />
+          </div>
+          <div id="loginErrorMsg" class="hidden" style="font-size:0.8rem;font-weight:600;color:var(--rose);background:var(--rose-soft);padding:0.65rem 0.85rem;border-radius:10px;">
+            Invalid username or passcode.
+          </div>
+          <button type="submit" class="btn btn-navy" style="width:100%;">Sign In</button>
+          <a href="index.html" class="btn btn-outline btn-sm" style="width:100%;">Back to Public Website</a>
+        </form>
+      </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="portalDashboard" class="hidden">
+      <header class="portal-header">
+        <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
+          <div>
+            <div style="font-weight:800;font-size:1.05rem;">Biotech Lab Admin Portal</div>
+            <div style="font-size:0.75rem;color:#BAE6FD;">Website Appointments &amp; Messages Manager</div>
+          </div>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <a href="index.html" class="btn btn-glass btn-sm">Public Website</a>
+            <button id="staffLogoutBtn" type="button" class="btn btn-sm" style="background:var(--rose);color:#fff;">Sign Out</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="container section-sm" style="display:grid;gap:1.5rem;">
+        <div class="grid grid-4">
+          <div class="glass-card stat-card">
+            <div class="stat-label" style="color:var(--brand-slate);">Total Appointments</div>
+            <div id="kpiTotalAppts" class="stat-num">0</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-label" style="color:var(--amber);">Pending Review</div>
+            <div id="kpiPendingAppts" class="stat-num" style="color:var(--amber);">0</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-label" style="color:var(--emerald);">Confirmed / Done</div>
+            <div id="kpiDoneAppts" class="stat-num" style="color:var(--emerald);">0</div>
+          </div>
+          <div class="glass-card stat-card">
+            <div class="stat-label" style="color:var(--brand-blue);">Website Messages</div>
+            <div id="kpiTotalMsgs" class="stat-num">0</div>
+          </div>
+        </div>
+
+        <div class="filter-bar" style="margin-bottom:0;">
+          <div class="filter-pills">
+            <button type="button" data-tab="appointments" class="filter-pill portal-tab active">Appointments (<span id="tabApptCount">0</span>)</button>
+            <button type="button" data-tab="messages" class="filter-pill portal-tab">Messages (<span id="tabMsgCount">0</span>)</button>
+            <button type="button" data-tab="settings" class="filter-pill portal-tab">Export &amp; Cloud Sync</button>
+          </div>
+          <button id="loadDemoBtn" type="button" class="btn btn-outline btn-sm">Load Sample Entries (Preview)</button>
+        </div>
+
+        <section id="panelAppts" style="display:grid;gap:1rem;">
+          <div class="glass-card" style="padding:1rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <input id="adminApptSearch" type="text" class="search-input" style="max-width:none;flex:1;min-width:200px;" placeholder="Search patient name, phone, or test..." />
+            <select id="adminApptStatusFilter" class="form-control" style="width:auto;">
+              <option value="All">All Statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Confirmed">Confirmed</option>
+              <option value="Completed">Completed</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
+          <div id="adminApptsList" style="display:grid;gap:0.85rem;"></div>
+        </section>
+
+        <section id="panelMsgs" class="hidden" style="display:grid;gap:1rem;">
+          <div class="glass-card" style="padding:1rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <input id="adminMsgSearch" type="text" class="search-input" style="max-width:none;flex:1;min-width:200px;" placeholder="Search sender name, phone, or message..." />
+            <select id="adminMsgStatusFilter" class="form-control" style="width:auto;">
+              <option value="All">All Messages</option>
+              <option value="Unread">Unread</option>
+              <option value="Read">Read</option>
+              <option value="Resolved">Resolved</option>
+            </select>
+          </div>
+          <div id="adminMsgsList" style="display:grid;gap:0.85rem;"></div>
+        </section>
+
+        <section id="panelSettings" class="hidden grid grid-2">
+          <div class="glass-card" style="padding:1.5rem;">
+            <h3 style="font-size:1.05rem;font-weight:800;">Export Records (CSV)</h3>
+            <p style="font-size:0.82rem;color:var(--brand-slate);margin:0.45rem 0 1rem;">Download appointments or contact messages as CSV files for Excel or Google Sheets.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;">
+              <button id="exportApptsCsvBtn" type="button" class="btn btn-primary btn-sm">Export Appointments CSV</button>
+              <button id="exportMsgsCsvBtn" type="button" class="btn btn-navy btn-sm">Export Messages CSV</button>
+            </div>
+          </div>
+
+          <div class="glass-card" style="padding:1.5rem;">
+            <h3 style="font-size:1.05rem;font-weight:800;">Live Multi-Device Sync (Webhook URL)</h3>
+            <p style="font-size:0.82rem;color:var(--brand-slate);margin:0.45rem 0 1rem;">Paste a Google Apps Script Web App URL or Firebase/POSLK webhook endpoint so submissions from any patient's phone sync live across devices.</p>
+            <form id="webhookSettingsForm" style="display:grid;gap:0.75rem;">
+              <input id="syncWebhookUrl" type="url" class="form-control" placeholder="https://script.google.com/macros/s/.../exec" />
+              <button type="submit" class="btn btn-whatsapp btn-sm" style="width:fit-content;">Save Sync Endpoint</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
