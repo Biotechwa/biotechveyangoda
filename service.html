@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services & Tests | Biotech Medical Laboratory</title>
-  <meta name="description" content="Browse Biochemistry, Hematology, ECG, Urine, Culture tests, fasting preparation guidelines, and price lists." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Tests & Prices | Biotech Medical Laboratory</title>
+  <meta name="description" content="Explore Biochemistry, Hematology, Urine, ECG tests and transparent price sheets at Biotech Medical Laboratory." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -17,16 +17,16 @@
     <div class="container top-bar-inner">
       <div class="top-bar-group">
         <span>Veyangoda · Bandaranayake Rd · Naiwala · Banduragoda</span>
-        <span>Mon–Sat: 6:30 AM – 8:30 PM (Bandaranayake Rd)</span>
+        <span>Open Mon–Sat from 6:30 AM</span>
       </div>
       <div class="top-bar-group">
-        <a href="tel:+94332291726">+94 33 229 1726</a>
-        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp Reports</a>
+        <a href="tel:+94332291726">Call: 033 229 1726</a>
+        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: 077 352 4143</a>
       </div>
     </div>
   </div>
 
-  <header class="site-header glass-nav">
+  <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
         <div class="brand-mark">BT</div>
@@ -36,141 +36,242 @@
         </div>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main Navigation">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="service.html" class="active">Services &amp; Tests</a>
+        <a href="about.html">About Us</a>
+        <a href="service.html" class="active">Tests &amp; Prices</a>
         <a href="appoinment.html">Appointment</a>
         <a href="contact.html">Contact</a>
       </nav>
 
       <div class="nav-cta">
         <a href="system.html" class="btn btn-outline btn-sm">Online Reports</a>
-        <a href="appoinment.html" class="btn btn-primary btn-sm">Book Test</a>
+        <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test</a>
       </div>
 
-      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Menu">&#9776;</button>
+      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Open menu">&#9776;</button>
     </div>
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
-      <a href="service.html" class="active">Services &amp; Tests</a>
-      <a href="appoinment.html">Book Appointment</a>
+      <a href="service.html" class="active">Tests &amp; Prices</a>
+      <a href="appoinment.html">Book Appointment / Home Visit</a>
       <a href="contact.html">Contact &amp; Branches</a>
-      <div class="mobile-drawer-actions">
-        <a href="system.html" class="btn btn-outline btn-sm" style="flex:1;">Online Reports</a>
-        <a href="appoinment.html" class="btn btn-primary btn-sm" style="flex:1;">Book Test</a>
-      </div>
+      <a href="system.html" class="btn btn-outline btn-sm" style="margin-top:6px;">Download Online Report</a>
+      <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test Now</a>
     </div>
   </header>
 
-  <section class="page-banner">
+  <section class="page-hero">
     <div class="container">
-      <div class="breadcrumb">Home / Services &amp; Tests</div>
-      <h1>Diagnostic Test Directory &amp; Preparation Guide</h1>
-      <p>Search our clinical test menu, review fasting and sample collection guidelines, view official price sheets, or book your test online.</p>
+      <h1>Tests &amp; Price Lists</h1>
+      <p>Find the medical test you need, check transparent price sheets, or book your appointment in one tap.</p>
+    </div>
+  </section>
+
+  <section id="prices" class="section section-soft">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:28px;">
+        <span class="section-kicker">Official Price Sheets</span>
+        <h2>Quick Test Price Lists</h2>
+        <p>Select a category below to view our current laboratory test prices.</p>
+      </div>
+      <div class="grid-4">
+        <a href="Biochemistry.html" class="quick-card">
+          <div class="quick-icon">&#129514;</div>
+          <h3>Biochemistry</h3>
+          <p>FBS, HbA1c, Lipid, Liver, Renal &amp; Electrolytes</p>
+          <span class="quick-link">Open Price Sheet &rarr;</span>
+        </a>
+        <a href="Hematology.html" class="quick-card">
+          <div class="quick-icon">&#129656;</div>
+          <h3>Hematology</h3>
+          <p>FBC, ESR, Blood Grouping &amp; Coagulation</p>
+          <span class="quick-link">Open Price Sheet &rarr;</span>
+        </a>
+        <a href="Urine.html" class="quick-card">
+          <div class="quick-icon">&#128300;</div>
+          <h3>Urine Tests</h3>
+          <p>UFR, Urine Culture, Microalbumin &amp; Pregnancy</p>
+          <span class="quick-link">Open Price Sheet &rarr;</span>
+        </a>
+        <a href="ECG Price.html" class="quick-card">
+          <div class="quick-icon">&#10084;&#65039;</div>
+          <h3>ECG Testing</h3>
+          <p>Resting 12-Lead Electrocardiogram</p>
+          <span class="quick-link">Open Price Sheet &rarr;</span>
+        </a>
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container">
+      <div class="section-head" style="margin-bottom:28px;">
+        <span class="section-kicker">Search Our Tests</span>
+        <h2>Popular Laboratory Investigations</h2>
+        <p>Filter by category or type a test name (e.g., FBC, Lipid, HbA1c, ECG).</p>
+      </div>
+
       <div class="filter-bar">
         <div class="filter-pills">
-          <button type="button" data-cat="All" class="filter-pill active">All Tests</button>
-          <button type="button" data-cat="Biochemistry" class="filter-pill">Biochemistry</button>
-          <button type="button" data-cat="Hematology" class="filter-pill">Hematology</button>
-          <button type="button" data-cat="ECG" class="filter-pill">ECG Testing</button>
-          <button type="button" data-cat="Urine" class="filter-pill">Urine Tests</button>
-          <button type="button" data-cat="Culture" class="filter-pill">Culture &amp; Micro</button>
-          <button type="button" data-cat="Packages" class="filter-pill">Health Packages</button>
+          <button type="button" class="filter-pill active" data-category="all">All Tests</button>
+          <button type="button" class="filter-pill" data-category="Biochemistry">Biochemistry</button>
+          <button type="button" class="filter-pill" data-category="Hematology">Hematology</button>
+          <button type="button" class="filter-pill" data-category="Urine">Urine</button>
+          <button type="button" class="filter-pill" data-category="Cardiology">ECG</button>
+          <button type="button" class="filter-pill" data-category="Packages">Health Packages</button>
         </div>
-        <input id="testSearchInput" type="text" class="search-input" placeholder="Search tests (e.g. FBC, ECG, Lipid)..." />
+        <input id="testSearchInput" type="search" class="search-input" placeholder="Search test name..." aria-label="Search lab tests" />
       </div>
 
-      <div id="testGrid" class="grid grid-3"></div>
-      <div id="emptyTestState" class="glass-card hidden" style="padding:2.5rem;text-align:center;">
-        <p style="font-weight:700;">No matching tests found.</p>
-        <p style="font-size:0.84rem;color:var(--brand-slate);margin-top:0.3rem;">Need a specialized test? Contact us on WhatsApp or book a custom test request.</p>
-      </div>
-
-      <!-- Direct links to existing official price sheets -->
-      <div class="glass-card" style="padding:1.75rem;margin-top:2.5rem;">
-        <h3 style="font-size:1.1rem;font-weight:800;">Official Department Price Lists</h3>
-        <p style="font-size:0.84rem;color:var(--brand-slate);margin-top:0.25rem;">View our latest published test fee sheets directly:</p>
-        <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1rem;">
-          <a href="Biochemistry.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Biochemistry Price List</a>
-          <a href="Hematology.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Hematology Price List</a>
-          <a href="Urine.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Urine Test Price List</a>
-          <a href="ECG Price.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">ECG Price List</a>
+      <div id="testGrid" class="grid-3">
+        <div class="test-card" data-category="Hematology" data-search="fbc full blood count hematology">
+          <span class="test-tag">Hematology</span>
+          <h3>Full Blood Count (FBC)</h3>
+          <p>Evaluates red blood cells, white blood cells, hemoglobin, and platelets for general health and infection screening.</p>
+          <div class="test-meta">
+            <span>No fasting needed</span>
+            <a href="appoinment.html?service=Full%20Blood%20Count%20(FBC)" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Biochemistry" data-search="fbs fasting blood sugar diabetes glucose">
+          <span class="test-tag">Biochemistry</span>
+          <h3>Fasting Blood Sugar (FBS)</h3>
+          <p>Measures blood glucose levels after 8–10 hours of fasting to screen and monitor diabetes.</p>
+          <div class="test-meta">
+            <span>8–10 hrs fasting</span>
+            <a href="appoinment.html?service=Fasting%20Blood%20Sugar%20(FBS)" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Biochemistry" data-search="lipid profile cholesterol triglycerides hdl ldl">
+          <span class="test-tag">Biochemistry</span>
+          <h3>Lipid Profile</h3>
+          <p>Complete cholesterol panel (Total, HDL, LDL, Triglycerides) to assess cardiovascular health.</p>
+          <div class="test-meta">
+            <span>10–12 hrs fasting</span>
+            <a href="appoinment.html?service=Lipid%20Profile" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Biochemistry" data-search="hba1c diabetes 3 month average">
+          <span class="test-tag">Biochemistry</span>
+          <h3>HbA1c (3-Month Sugar)</h3>
+          <p>Reflects average blood sugar control over the past 2 to 3 months without requiring fasting.</p>
+          <div class="test-meta">
+            <span>No fasting needed</span>
+            <a href="appoinment.html?service=HbA1c" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Biochemistry" data-search="liver profile lft sgot sgpt bilirubin">
+          <span class="test-tag">Biochemistry</span>
+          <h3>Liver Function Test (LFT)</h3>
+          <p>Checks liver enzymes (SGOT/AST, SGPT/ALT), bilirubin, and proteins to evaluate liver health.</p>
+          <div class="test-meta">
+            <span>Same-day report</span>
+            <a href="appoinment.html?service=Liver%20Function%20Test%20(LFT)" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Biochemistry" data-search="renal kidney creatinine urea electrolytes">
+          <span class="test-tag">Biochemistry</span>
+          <h3>Serum Creatinine &amp; Renal</h3>
+          <p>Measures kidney filtration function and key electrolytes for early renal care.</p>
+          <div class="test-meta">
+            <span>Same-day report</span>
+            <a href="appoinment.html?service=Serum%20Creatinine%20%26%20Renal" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Urine" data-search="ufr urine full report infection">
+          <span class="test-tag">Urine</span>
+          <h3>Urine Full Report (UFR)</h3>
+          <p>Microscopic and chemical urine analysis to check urinary tract health, sugar, and protein.</p>
+          <div class="test-meta">
+            <span>Morning sample ideal</span>
+            <a href="appoinment.html?service=Urine%20Full%20Report%20(UFR)" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Cardiology" data-search="ecg heart electrocardiogram">
+          <span class="test-tag">Cardiology</span>
+          <h3>Resting 12-Lead ECG</h3>
+          <p>Quick, painless recording of heart electrical activity performed at our main Veyangoda facility.</p>
+          <div class="test-meta">
+            <span>Immediate trace</span>
+            <a href="appoinment.html?service=Resting%20ECG" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
+        </div>
+        <div class="test-card" data-category="Packages" data-search="full body wellness health checkup package">
+          <span class="test-tag">Health Packages</span>
+          <h3>Family Wellness Checkup</h3>
+          <p>Combines FBC, FBS, Lipid Profile, Liver &amp; Kidney screening, and UFR for complete annual health monitoring.</p>
+          <div class="test-meta">
+            <span>Home visit available</span>
+            <a href="appoinment.html?service=Family%20Wellness%20Checkup" class="quick-link" style="padding:0;">Book &rarr;</a>
+          </div>
         </div>
       </div>
+
+      <p id="emptyTestState" class="hidden" style="text-align:center;color:var(--muted);padding:30px 0;">No matching tests found. Message us on WhatsApp with your doctor's slip and we'll help right away.</p>
     </div>
   </section>
+
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div style="font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:0.65rem;">Bio<span style="color:#7DD3FC;">tech</span> Medical Laboratory</div>
-        <p style="font-size:0.84rem;color:rgba(255,255,255,0.72);max-width:420px;">
-          Delivering accurate, fast, and confidential diagnostic laboratory services across Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda for over 23 years.
-        </p>
-        <div style="display:flex;gap:0.65rem;margin-top:1rem;">
-          <a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">Facebook</a>
-          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp</a>
-        </div>
-      </div>
-
-      <div>
-        <div class="footer-heading">Quick Links</div>
-        <div class="footer-links">
-          <a href="about.html">About &amp; Quality</a>
-          <a href="service.html">Tests &amp; Preparation</a>
-          <a href="system.html">Online Reports Portal</a>
-          <a href="appoinment.html">Book Appointment</a>
-          <a href="contact.html">Branches &amp; Contact</a>
-        </div>
-      </div>
-
-      <div>
-        <div class="footer-heading">Main Laboratory</div>
-        <div class="footer-links">
-          <span>117A, Negombo Road, Veyangoda</span>
-          <a href="tel:+94332291726">Tel: +94 33 229 1726</a>
-          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a>
-          <a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-          &copy; 2026 Biotech Medical Laboratory. All Rights Reserved.
-          <a href="lab-portal.html" class="staff-dot" title="Staff Portal" aria-label="Staff Portal">&#128274;</a>
+          <h4>Biotech Medical Laboratory</h4>
+          <p style="margin:0 0 12px;font-size:14.5px;">Trusted diagnostic laboratory serving Veyangoda and surrounding communities with accurate reports, experienced MLTs, and convenient home sample collection for over 23 years.</p>
+          <p style="margin:0;font-size:14px;">117A, Negombo Road, Veyangoda</p>
         </div>
-        <div>Veyangoda · Sri Lanka</div>
+        <div>
+          <h4>For Patients</h4>
+          <ul class="footer-links">
+            <li><a href="system.html">Download Online Report</a></li>
+            <li><a href="appoinment.html">Book Lab / Home Visit</a></li>
+            <li><a href="service.html">Tests &amp; Price Sheets</a></li>
+            <li><a href="index.html#prepare">How to Prepare for Your Test</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Price Lists</h4>
+          <ul class="footer-links">
+            <li><a href="Biochemistry.html">Biochemistry Prices</a></li>
+            <li><a href="Hematology.html">Hematology Prices</a></li>
+            <li><a href="Urine.html">Urine Tests Prices</a></li>
+            <li><a href="ECG Price.html">ECG Price List</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+94332291726">Landline: +94 33 229 1726</a></li>
+            <li><a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a></li>
+            <li><a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer">Facebook Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Biotech Medical Laboratory, Veyangoda. All rights reserved.</span>
+        <a href="lab-portal.html" class="staff-dot" title="Staff Login">&#128274;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Glassy WhatsApp Widget -->
   <div class="wa-widget">
-    <div id="waPopup" class="wa-popup">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
-        <strong style="font-size:0.84rem;color:var(--brand-navy);">Biotech Laboratory</strong>
-        <button id="waCloseBtn" type="button" style="border:none;background:none;font-size:1.1rem;cursor:pointer;color:var(--brand-slate);">&times;</button>
+    <div id="waPopup" class="wa-popup" role="dialog" aria-label="WhatsApp Support">
+      <div class="wa-popup-head">
+        <strong>Biotech WhatsApp Help</strong>
+        <button id="waCloseBtn" type="button" class="wa-popup-close" aria-label="Close">&times;</button>
       </div>
-      <p style="font-size:0.78rem;color:var(--brand-slate);margin-bottom:0.75rem;">
-        Need test fees, fasting prep advice, report updates, or a home sample collection? Chat with our lab team on WhatsApp.
-      </p>
-      <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-         target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width:100%;">
-        Start WhatsApp Chat
-      </a>
+      <div class="wa-popup-body">
+        <p style="margin:0;">Need your report, test prices, or a home visit? Chat with our lab team directly.</p>
+        <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20help%20with%20a%20lab%20test%20or%20report." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Start WhatsApp Chat</a>
+        <a href="tel:+94332291726" class="btn btn-outline btn-sm">Call 033 229 1726</a>
+      </div>
     </div>
-    <button id="waToggleBtn" type="button" class="wa-toggle" aria-label="WhatsApp Lab Support">
-      <span class="wa-circle">WA</span>
-      <span>WhatsApp Lab</span>
+    <button id="waToggleBtn" type="button" class="wa-fab" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.83 3 3 8.83 3 16c0 2.3.6 4.54 1.74 6.51L3 29l6.67-1.75A12.93 12.93 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm0 23.7c-2.02 0-4-.54-5.73-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.4A10.65 10.65 0 0 1 5.3 16c0-5.9 4.8-10.7 10.7-10.7S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.87-8.01c-.32-.16-1.9-.94-2.19-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.01 1.26-.19.21-.37.24-.69.08-.32-.16-1.36-.5-2.58-1.6-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.32c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>
     </button>
   </div>
 

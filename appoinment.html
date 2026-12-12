@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Book Appointment | Biotech Medical Laboratory</title>
-  <meta name="description" content="Book an online laboratory appointment or home sample collection at Biotech Medical Laboratory Veyangoda." />
+  <meta name="description" content="Book a lab test or home sample collection visit at Biotech Medical Laboratory Veyangoda." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -17,16 +17,16 @@
     <div class="container top-bar-inner">
       <div class="top-bar-group">
         <span>Veyangoda · Bandaranayake Rd · Naiwala · Banduragoda</span>
-        <span>Mon–Sat: 6:30 AM – 8:30 PM (Bandaranayake Rd)</span>
+        <span>Open Mon–Sat from 6:30 AM</span>
       </div>
       <div class="top-bar-group">
-        <a href="tel:+94332291726">+94 33 229 1726</a>
-        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp Reports</a>
+        <a href="tel:+94332291726">Call: 033 229 1726</a>
+        <a class="top-bar-wa" href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: 077 352 4143</a>
       </div>
     </div>
   </div>
 
-  <header class="site-header glass-nav">
+  <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
         <div class="brand-mark">BT</div>
@@ -36,218 +36,197 @@
         </div>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main Navigation">
         <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="service.html">Services &amp; Tests</a>
+        <a href="about.html">About Us</a>
+        <a href="service.html">Tests &amp; Prices</a>
         <a href="appoinment.html" class="active">Appointment</a>
         <a href="contact.html">Contact</a>
       </nav>
 
       <div class="nav-cta">
         <a href="system.html" class="btn btn-outline btn-sm">Online Reports</a>
-        <a href="appoinment.html" class="btn btn-primary btn-sm">Book Test</a>
+        <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test</a>
       </div>
 
-      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Menu">&#9776;</button>
+      <button id="mobileMenuBtn" type="button" class="menu-toggle" aria-label="Open menu">&#9776;</button>
     </div>
 
     <div id="mobileDrawer" class="mobile-drawer">
       <a href="index.html">Home</a>
       <a href="about.html">About Us</a>
-      <a href="service.html">Services &amp; Tests</a>
-      <a href="appoinment.html" class="active">Book Appointment</a>
+      <a href="service.html">Tests &amp; Prices</a>
+      <a href="appoinment.html" class="active">Book Appointment / Home Visit</a>
       <a href="contact.html">Contact &amp; Branches</a>
-      <div class="mobile-drawer-actions">
-        <a href="system.html" class="btn btn-outline btn-sm" style="flex:1;">Online Reports</a>
-        <a href="appoinment.html" class="btn btn-primary btn-sm" style="flex:1;">Book Test</a>
-      </div>
+      <a href="system.html" class="btn btn-outline btn-sm" style="margin-top:6px;">Download Online Report</a>
+      <a href="appoinment.html" class="btn btn-primary btn-sm">Book a Test Now</a>
     </div>
   </header>
 
-  <section class="page-banner">
+  <section class="page-hero">
     <div class="container">
-      <div class="breadcrumb">Home / Book Appointment</div>
-      <h1>Book a Lab Test or Home Sample Collection</h1>
-      <p>Skip the morning queue or request a trained phlebotomist to visit your home across Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda.</p>
+      <h1>Book a Lab Test or Home Visit</h1>
+      <p>Simple 1-minute booking. Choose your branch or request a nurse to visit your home.</p>
     </div>
   </section>
 
   <section class="section">
-    <div class="container">
-      <div class="grid grid-2" style="gap:2rem;align-items:start;">
-        <div class="glass-card form-card wow fadeInUp">
-          <span class="eyebrow">Online Booking Form</span>
-          <h2 style="font-size:1.4rem;font-weight:800;margin-bottom:1.25rem;">Patient &amp; Test Details</h2>
+    <div class="container split-grid" style="align-items:start;">
+      <div class="form-card">
+        <h2 style="margin:0 0 6px;color:var(--navy);font-size:22px;">Patient Booking Details</h2>
+        <p style="margin:0 0 22px;color:var(--muted);font-size:14.5px;">Fill in the fields below and our team will confirm your appointment quickly.</p>
 
-          <form id="appointmentForm" class="form-grid">
-            <input id="apptWebsiteHp" type="text" name="company_website" tabindex="-1" autocomplete="off" class="hp-field" aria-hidden="true" />
-            <div class="form-row-2">
-              <div>
-                <label for="apptName" class="form-label">Full Name *</label>
-                <input id="apptName" type="text" required class="form-control" placeholder="e.g. Nimal Perera" />
-              </div>
-              <div>
-                <label for="apptPhone" class="form-label">Mobile / WhatsApp Number *</label>
-                <input id="apptPhone" type="tel" required class="form-control" placeholder="e.g. 077 123 4567" />
-              </div>
+        <form id="appointmentForm" novalidate>
+          <div class="hp-field" aria-hidden="true">
+            <label for="apptWebsiteHp">Website</label>
+            <input type="text" id="apptWebsiteHp" name="company_website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="apptName">Patient Full Name *</label>
+              <input id="apptName" type="text" class="form-control" placeholder="e.g., Kamal Perera" required />
             </div>
-
-            <div class="form-row-2">
-              <div>
-                <label for="apptEmail" class="form-label">Email Address</label>
-                <input id="apptEmail" type="email" class="form-control" placeholder="Optional" />
-              </div>
-              <div>
-                <label for="apptVisitType" class="form-label">Visit Type *</label>
-                <select id="apptVisitType" required class="form-control">
-                  <option value="Walk-in Lab Visit">Walk-in Lab Visit</option>
-                  <option value="Home Sample Collection">Home Sample Collection</option>
-                </select>
-              </div>
+            <div class="form-group">
+              <label for="apptPhone">Mobile / WhatsApp Number *</label>
+              <input id="apptPhone" type="tel" class="form-control" placeholder="07X XXX XXXX" required />
             </div>
-
-            <div class="form-row-2">
-              <div>
-                <label for="apptBranch" class="form-label">Preferred Branch / Area *</label>
-                <select id="apptBranch" required class="form-control">
-                  <option value="Veyangoda (Main Lab)">Veyangoda (Main Lab — Negombo Rd)</option>
-                  <option value="Bandaranayake Road">Bandaranayake Road</option>
-                  <option value="Naiwala">Naiwala</option>
-                  <option value="Banduragoda">Banduragoda</option>
-                </select>
-              </div>
-              <div>
-                <label for="apptService" class="form-label">Test / Service *</label>
-                <select id="apptService" required class="form-control">
-                  <option value="Full Blood Count (FBC)">Full Blood Count (FBC)</option>
-                  <option value="Biochemistry / Lipid & Fasting Blood Sugar">Biochemistry / Lipid &amp; Fasting Blood Sugar</option>
-                  <option value="HbA1c (Diabetes Monitoring)">HbA1c (Diabetes Monitoring)</option>
-                  <option value="Liver / Renal Profile (LFT / RFT)">Liver / Renal Profile (LFT / RFT)</option>
-                  <option value="High-Sensitivity 12-Lead ECG">High-Sensitivity 12-Lead ECG</option>
-                  <option value="Urine Full Report (UFR)">Urine Full Report (UFR)</option>
-                  <option value="Urine Culture & ABST">Urine Culture &amp; ABST</option>
-                  <option value="Preventive Family Wellness Panel">Preventive Family Wellness Panel</option>
-                  <option value="Other / Multiple Tests">Other / Multiple Tests</option>
-                </select>
-              </div>
+            <div class="form-group">
+              <label for="apptEmail">Email (Optional)</label>
+              <input id="apptEmail" type="email" class="form-control" placeholder="you@example.com" />
             </div>
-
-            <div class="form-row-2">
-              <div>
-                <label for="apptDate" class="form-label">Preferred Date *</label>
-                <input id="apptDate" type="date" required class="form-control" />
-              </div>
-              <div>
-                <label for="apptTime" class="form-label">Preferred Time Slot</label>
-                <select id="apptTime" class="form-control">
-                  <option value="Morning (6:30 AM – 9:30 AM) — Fasting">Morning (6:30 AM – 9:30 AM) — Fasting</option>
-                  <option value="Mid-Morning (9:30 AM – 12:30 PM)">Mid-Morning (9:30 AM – 12:30 PM)</option>
-                  <option value="Afternoon (12:30 PM – 4:30 PM)">Afternoon (12:30 PM – 4:30 PM)</option>
-                  <option value="Evening (4:30 PM – 8:30 PM)">Evening (4:30 PM – 8:30 PM)</option>
-                </select>
-              </div>
+            <div class="form-group">
+              <label for="apptVisitType">Visit Type *</label>
+              <select id="apptVisitType" class="form-control" required>
+                <option value="Lab Visit">Lab Visit (Walk-In)</option>
+                <option value="Home Visit">Home Sample Collection</option>
+              </select>
             </div>
-
-            <div>
-              <label for="apptNotes" class="form-label">Home Address (for Home Visit) or Special Notes</label>
-              <textarea id="apptNotes" rows="3" class="form-control" placeholder="Include address or doctor's requested tests..."></textarea>
+            <div class="form-group">
+              <label for="apptBranch">Preferred Branch *</label>
+              <select id="apptBranch" class="form-control" required>
+                <option value="Veyangoda (Main Lab)">Veyangoda (Main Lab)</option>
+                <option value="Bandaranayake Road">Bandaranayake Road Branch</option>
+                <option value="Naiwala">Naiwala Collection Center</option>
+                <option value="Banduragoda">Banduragoda Collection Center</option>
+              </select>
             </div>
-
-            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;margin-top:0.35rem;">
-              <button type="submit" class="btn btn-primary">Confirm Appointment</button>
-              <button type="button" id="apptWhatsAppBtn" class="btn btn-whatsapp">Also Send via WhatsApp</button>
+            <div class="form-group">
+              <label for="apptService">Test / Package *</label>
+              <select id="apptService" class="form-control" required>
+                <option value="Full Blood Count (FBC)">Full Blood Count (FBC)</option>
+                <option value="Fasting Blood Sugar (FBS)">Fasting Blood Sugar (FBS)</option>
+                <option value="Lipid Profile">Lipid Profile</option>
+                <option value="HbA1c">HbA1c</option>
+                <option value="Liver Function Test (LFT)">Liver Function Test (LFT)</option>
+                <option value="Serum Creatinine &amp; Renal">Serum Creatinine &amp; Renal</option>
+                <option value="Urine Full Report (UFR)">Urine Full Report (UFR)</option>
+                <option value="Resting ECG">Resting ECG</option>
+                <option value="Family Wellness Checkup">Family Wellness Checkup</option>
+                <option value="Other / Doctor Prescription">Other (As per Doctor's Slip)</option>
+              </select>
             </div>
-          </form>
-        </div>
-
-        <div style="display:grid;gap:1.25rem;">
-          <div class="glass-card media-card wow fadeInUp" data-wow-delay="0.1s">
-            <img src="img/home-collection.jpg" alt="Home sample collection" />
-            <div class="media-card-body">
-              <h3 style="font-size:1.05rem;font-weight:800;">Fasting Test Reminder</h3>
-              <p style="font-size:0.84rem;color:var(--brand-slate);margin-top:0.35rem;">
-                For Fasting Blood Sugar (FBS) and Lipid Profile, fast for 10–12 hours overnight. Plain drinking water is permitted. Morning slots from 6:30 AM are recommended.
-              </p>
+            <div class="form-group">
+              <label for="apptDate">Preferred Date *</label>
+              <input id="apptDate" type="date" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="apptTime">Preferred Time Slot *</label>
+              <select id="apptTime" class="form-control" required>
+                <option value="6:30 AM – 8:30 AM (Fasting Ideal)">6:30 AM – 8:30 AM (Ideal for Fasting)</option>
+                <option value="8:30 AM – 11:00 AM">8:30 AM – 11:00 AM</option>
+                <option value="11:00 AM – 2:00 PM">11:00 AM – 2:00 PM</option>
+                <option value="2:00 PM – 5:00 PM">2:00 PM – 5:00 PM</option>
+                <option value="5:00 PM – 7:00 PM">5:00 PM – 7:00 PM</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="apptNotes">Home Address (for Home Visit) or Extra Notes</label>
+              <textarea id="apptNotes" class="form-control" placeholder="Include your address if booking a Home Visit, or list additional tests from your doctor's slip..."></textarea>
             </div>
           </div>
 
-          <div class="glass-card wow fadeInUp" data-wow-delay="0.15s" style="padding:1.5rem;">
-            <h3 style="font-size:1rem;font-weight:800;margin-bottom:0.65rem;">Need Urgent Assistance?</h3>
-            <p style="font-size:0.84rem;color:var(--brand-slate);">Call our main laboratory reception or message us directly on WhatsApp:</p>
-            <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-top:1rem;">
-              <a href="tel:+94332291726" class="btn btn-outline btn-sm">Call +94 33 229 1726</a>
-              <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp +94 77 352 4143</a>
-            </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;">
+            <button type="submit" class="btn btn-primary" style="flex:1;min-width:200px;">Confirm Appointment</button>
+            <button id="apptWhatsAppBtn" type="button" class="btn btn-wa" style="flex:1;min-width:200px;">Send via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+
+      <div style="display:grid;gap:20px;">
+        <div class="photo-card">
+          <img src="img/home-collection.jpg" alt="Friendly nurse providing home sample collection" />
+        </div>
+        <div class="card">
+          <h3>Prefer to Book by Phone?</h3>
+          <p>Our friendly reception team is ready to help you schedule a lab visit or home collection right away.</p>
+          <div style="display:grid;gap:10px;">
+            <a href="tel:+94332291726" class="btn btn-outline">Call 033 229 1726</a>
+            <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp 077 352 4143</a>
           </div>
         </div>
       </div>
     </div>
   </section>
+
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div style="font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:0.65rem;">Bio<span style="color:#7DD3FC;">tech</span> Medical Laboratory</div>
-        <p style="font-size:0.84rem;color:rgba(255,255,255,0.72);max-width:420px;">
-          Delivering accurate, fast, and confidential diagnostic laboratory services across Veyangoda, Bandaranayake Road, Naiwala, and Banduragoda for over 23 years.
-        </p>
-        <div style="display:flex;gap:0.65rem;margin-top:1rem;">
-          <a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">Facebook</a>
-          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">WhatsApp</a>
-        </div>
-      </div>
-
-      <div>
-        <div class="footer-heading">Quick Links</div>
-        <div class="footer-links">
-          <a href="about.html">About &amp; Quality</a>
-          <a href="service.html">Tests &amp; Preparation</a>
-          <a href="system.html">Online Reports Portal</a>
-          <a href="appoinment.html">Book Appointment</a>
-          <a href="contact.html">Branches &amp; Contact</a>
-        </div>
-      </div>
-
-      <div>
-        <div class="footer-heading">Main Laboratory</div>
-        <div class="footer-links">
-          <span>117A, Negombo Road, Veyangoda</span>
-          <a href="tel:+94332291726">Tel: +94 33 229 1726</a>
-          <a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a>
-          <a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-bottom">
-      <div class="container footer-bottom-inner">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-          &copy; 2026 Biotech Medical Laboratory. All Rights Reserved.
-          <a href="lab-portal.html" class="staff-dot" title="Staff Portal" aria-label="Staff Portal">&#128274;</a>
+          <h4>Biotech Medical Laboratory</h4>
+          <p style="margin:0 0 12px;font-size:14.5px;">Trusted diagnostic laboratory serving Veyangoda and surrounding communities with accurate reports, experienced MLTs, and convenient home sample collection for over 23 years.</p>
+          <p style="margin:0;font-size:14px;">117A, Negombo Road, Veyangoda</p>
         </div>
-        <div>Veyangoda · Sri Lanka</div>
+        <div>
+          <h4>For Patients</h4>
+          <ul class="footer-links">
+            <li><a href="system.html">Download Online Report</a></li>
+            <li><a href="appoinment.html">Book Lab / Home Visit</a></li>
+            <li><a href="service.html">Tests &amp; Price Sheets</a></li>
+            <li><a href="index.html#prepare">How to Prepare for Your Test</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Price Lists</h4>
+          <ul class="footer-links">
+            <li><a href="Biochemistry.html">Biochemistry Prices</a></li>
+            <li><a href="Hematology.html">Hematology Prices</a></li>
+            <li><a href="Urine.html">Urine Tests Prices</a></li>
+            <li><a href="ECG Price.html">ECG Price List</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+94332291726">Landline: +94 33 229 1726</a></li>
+            <li><a href="https://wa.me/94773524143" target="_blank" rel="noopener noreferrer">WhatsApp: +94 77 352 4143</a></li>
+            <li><a href="mailto:biotechveyangoda.com@gmail.com">biotechveyangoda.com@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/p/Biotech-laboratory-veyangoda-100063661465542/" target="_blank" rel="noopener noreferrer">Facebook Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Biotech Medical Laboratory, Veyangoda. All rights reserved.</span>
+        <a href="lab-portal.html" class="staff-dot" title="Staff Login">&#128274;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Floating Glassy WhatsApp Widget -->
   <div class="wa-widget">
-    <div id="waPopup" class="wa-popup">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
-        <strong style="font-size:0.84rem;color:var(--brand-navy);">Biotech Laboratory</strong>
-        <button id="waCloseBtn" type="button" style="border:none;background:none;font-size:1.1rem;cursor:pointer;color:var(--brand-slate);">&times;</button>
+    <div id="waPopup" class="wa-popup" role="dialog" aria-label="WhatsApp Support">
+      <div class="wa-popup-head">
+        <strong>Biotech WhatsApp Help</strong>
+        <button id="waCloseBtn" type="button" class="wa-popup-close" aria-label="Close">&times;</button>
       </div>
-      <p style="font-size:0.78rem;color:var(--brand-slate);margin-bottom:0.75rem;">
-        Need test fees, fasting prep advice, report updates, or a home sample collection? Chat with our lab team on WhatsApp.
-      </p>
-      <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20to%20make%20an%20inquiry."
-         target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="width:100%;">
-        Start WhatsApp Chat
-      </a>
+      <div class="wa-popup-body">
+        <p style="margin:0;">Need your report, test prices, or a home visit? Chat with our lab team directly.</p>
+        <a href="https://wa.me/94773524143?text=Hello%20Biotech%20Laboratory%2C%20I%20would%20like%20help%20with%20a%20lab%20test%20or%20report." target="_blank" rel="noopener noreferrer" class="btn btn-wa btn-sm">Start WhatsApp Chat</a>
+        <a href="tel:+94332291726" class="btn btn-outline btn-sm">Call 033 229 1726</a>
+      </div>
     </div>
-    <button id="waToggleBtn" type="button" class="wa-toggle" aria-label="WhatsApp Lab Support">
-      <span class="wa-circle">WA</span>
-      <span>WhatsApp Lab</span>
+    <button id="waToggleBtn" type="button" class="wa-fab" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.83 3 3 8.83 3 16c0 2.3.6 4.54 1.74 6.51L3 29l6.67-1.75A12.93 12.93 0 0 0 16 29c7.17 0 13-5.83 13-13S23.17 3 16 3zm0 23.7c-2.02 0-4-.54-5.73-1.56l-.41-.24-3.96 1.04 1.06-3.86-.27-.4A10.65 10.65 0 0 1 5.3 16c0-5.9 4.8-10.7 10.7-10.7S26.7 10.1 26.7 16 21.9 26.7 16 26.7zm5.87-8.01c-.32-.16-1.9-.94-2.19-1.05-.29-.11-.51-.16-.72.16-.21.32-.83 1.05-1.01 1.26-.19.21-.37.24-.69.08-.32-.16-1.36-.5-2.58-1.6-.95-.85-1.6-1.9-1.79-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.1-1.12 2.68s1.15 3.1 1.31 3.32c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/></svg>
     </button>
   </div>
 
