@@ -430,6 +430,7 @@ textarea.form-control { min-height: 110px; resize: vertical; }
 
 /* Responsive */
 @media (max-width: 980px) {
+  .top-bar { display: none; }
   .nav-links, .nav-cta { display: none; }
   .menu-toggle { display: grid; place-items: center; }
   .feature-strip, .counter-grid, .price-strip, .grid-4, .grid-3, .footer-grid { grid-template-columns: repeat(2, 1fr); }
@@ -437,8 +438,6 @@ textarea.form-control { min-height: 110px; resize: vertical; }
   .hero-banner::before { background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.84) 65%, rgba(255, 255, 255, 0.72) 100%); }
 }
 @media (max-width: 640px) {
-  .top-bar { font-size: 12px; }
-  .top-bar-inner { justify-content: center; text-align: center; }
   .nav-inner { height: 68px; }
   .hero-banner { min-height: 430px; }
   .hero-banner-content { padding: 40px 0 64px; }
